@@ -1,2 +1,2 @@
 // Display current year automatically
-document.getElementById("year").textContent = new Date().getFullYear();git add .
+document.getElementById("year").textContent = new Date().getFullYear();
